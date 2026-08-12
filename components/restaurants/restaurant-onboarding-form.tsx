@@ -99,6 +99,7 @@ export function RestaurantOnboardingForm() {
     }
 
     setIsLocating(true)
+
     navigator.geolocation.getCurrentPosition(
       (position) => {
         form.setFieldValue("latitude", position.coords.latitude.toFixed(6))
