@@ -1,3 +1,6 @@
+/*
+For a new restaurant: lock the profile_subscriptions row, COUNT the owner’s restaurant_members rows with role OWNER, and compare that with restaurantLimit. If they’re at the limit, return 403.
+*/
 import "server-only"
 
 import { and, count, eq } from "drizzle-orm"
